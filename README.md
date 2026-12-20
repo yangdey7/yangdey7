@@ -29,7 +29,7 @@ I'm passionate about using technology to solve real-world problems and building 
 
 ### 📌 Featured Projects
 
-- **Bhutan Insurance Limited Knowlegde Partner (Kuenkhyen)** – An AI agent that extracts information from insurance documents and provides answers with supporting citations.
+- **Bhutan Insurance Limited Knowledge Partner (Kuenkhyen)** – An AI agent that extracts information from insurance documents and provides answers with supporting citations.
 - **PersonaWaves** – A multimodal communication analyzer that evaluates confidence, clarity, energy, and engagement.
 - **Electronic Document Management System** – An AI-based document classification system using Deep Learning.
 - **Dog Breed Classifier** – A CNN-based image classification project.
